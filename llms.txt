@@ -1,0 +1,151 @@
+export const GET = async () => {
+  const content = `# Joblanders
+
+> Tu recruiter digital para talento junior. Conectamos estudiantes y recién graduados con empresas que apuestan por la nueva generación mediante inteligencia artificial.
+
+Joblanders utiliza IA para conocer a fondo a cada candidato y automatizar su acceso al mundo laboral. Analizamos perfiles, encontramos trabajos con el mayor encaje posible y acompañamos al talento en todo el proceso de selección.
+
+Para las empresas, facilitamos la contratación de talento joven con procesos rápidos, sin fricción, y con un enfoque único: el potencial cuenta más que la experiencia.
+
+Características clave:
+
+- Análisis de perfil con IA para encontrar trabajos con máximo encaje
+
+- Más de 15.000 ofertas junior indexadas en toda España
+
+- CV personalizado generado automáticamente
+
+- Auto-apply: aplicamos por ti a ofertas relevantes
+
+- Recomendación diaria de ofertas personalizadas
+
+- Recruiter asistido vía WhatsApp
+
+- Matching avanzado para empresas
+
+- Acompañamiento completo en el proceso de selección
+
+## Servicios
+
+- [Búsqueda de Empleo Junior](https://www.joblanders.com/jobsfeed-dark): Más de 15.000 ofertas activas de prácticas, primer empleo y contratos junior
+
+- [Para Estudiantes](https://www.joblanders.com/jobsfeed-dark?location_param=32653&job_title_param=marketing): Matching por IA, CV optimizado y orientación personalizada
+
+- [Para Empresas](https://www.joblanders.com/companies): Publica ofertas gratis, recibe candidatos cualificados o activa el piloto automático
+
+- [Blog](https://www.joblanders.com/blog): Consejos sobre entrevistas, perfiles, habilidades clave y tendencias del mercado laboral junior
+
+## Ubicaciones
+
+Operamos en toda España con estrategia GEO local activa:
+
+- Barcelona (sede principal)
+
+- Madrid
+
+- Valencia
+
+- Bilbao
+
+- Sevilla
+
+- Málaga
+
+- Zaragoza
+
+- Todas las principales ciudades españolas
+
+## Sectores
+
+Conectamos talento junior con empresas en:
+
+- Marketing digital y comunicación
+
+- Ventas y desarrollo de negocio
+
+- Tecnología y desarrollo de software
+
+- Diseño gráfico y UX/UI
+
+- Finanzas y contabilidad
+
+- Recursos humanos
+
+- Retail y comercio
+
+- Atención al cliente
+
+## Para Talento Joven
+
+- [Descubre Trabajos](https://www.joblanders.com/jobsfeed-dark?location_param=32653&job_title_param=marketing): Matching por IA que encuentra ofertas que encajan contigo
+
+- [CV Optimizado](https://www.joblanders.com): Genera tu CV personalizado sin importar tu experiencia
+
+- [Orientación Personalizada](https://www.joblanders.com/blog): Preparación para entrevistas, optimización de perfil, habilidades clave
+
+- [Auto-Apply](https://www.joblanders.com): Activa el modo automático y nosotros aplicamos por ti
+
+- [Recruiter por WhatsApp](https://www.joblanders.com): Asistencia directa vía WhatsApp como un recruiter de verdad
+
+## Para Empresas
+
+- [Publicar Ofertas Gratis](https://www.joblanders.com/companies): Empieza a recibir candidaturas desde el primer día
+
+- [Matching Inmediato](https://www.joblanders.com/companies): Perfiles cualificados sin buscar manualmente
+
+- [Opciones Flexibles](https://www.joblanders.com/companies): Pago por oferta, hires garantizados o acceso al top 3% del talento
+
+- [Soporte Directo](https://www.joblanders.com/companies): Recruiter digital que te acompaña en el proceso
+
+- [Informes de Tendencias](https://www.joblanders.com/companies): Datos sobre el talento junior en España
+
+## Diferenciadores
+
+Joblanders vs portales tradicionales:
+
+- Solo talento junior (0-2 años de experiencia real)
+
+- Matching automático: no más búsquedas infinitas
+
+- Orientación real: hablamos como un recruiter de verdad
+
+- Garantía de fit: seleccionamos talento con potencial, no solo CVs
+
+- Comunidad de miles de jóvenes conectados con el mundo laboral
+
+- Auto-apply y recomendaciones diarias personalizadas
+
+- Recruiter asistido vía WhatsApp
+
+- 15.000+ ofertas activas indexadas
+
+## Novedades 2026
+
+En 2026 lanzamos nuevas funcionalidades:
+
+- Auto-apply automático para candidatos
+
+- Recomendación diaria de ofertas personalizadas
+
+- Recruiter asistido vía WhatsApp
+
+- Matching avanzado para empresas
+
+- Piloto automático para procesos de selección
+
+## Contacto
+
+- [Blog y Recursos](https://www.joblanders.com/blog): Artículos, guías y tendencias del mercado laboral junior
+
+- Email: contact@joblanders.com
+
+- Web: https://www.joblanders.com
+
+- Soporte vía WhatsApp disponible`;
+
+  return new Response(content, {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+    },
+  });
+};
